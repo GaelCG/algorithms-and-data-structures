@@ -1,0 +1,12 @@
+# Binarios y símbolos de compilación
+build/
+*.dSYM/
+*.out
+
+# Entrada/salida local y extensiones del editor
+input.txt
+output.txt
+.cph/
+.vscode/
+
+.DS_Store
